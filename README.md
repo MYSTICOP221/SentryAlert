@@ -2,6 +2,11 @@
 
 **Vulnerability intelligence dashboard and passive open-source dependency scanner**, built with Python and Streamlit.
 
+**🔗 Live app:** https://sentryalert.streamlit.app/
+
+> The live app runs on Streamlit's servers. Use it with public data or fictional manifests only.
+> Don't upload confidential dependency files to a public deployment.
+
 ![SentryAlert dashboard](SentryAlert/images/dashboard.png)
 
 SentryAlert combines public CVE data from NVD, CISA's Known Exploited Vulnerabilities (KEV) catalog, and OSV package advisories. Use it to explore security advisories and check declared dependency versions against known vulnerabilities.
@@ -27,9 +32,13 @@ SentryAlert/                         # GitHub repository root
 │   └── workflows/
 │       ├── kev-alerts.yml
 │       └── tests.yml
+├── README.md
 └── SentryAlert/                     # Application folder (run everything from here)
+    ├── .gitignore
     ├── .streamlit/
     │   └── config.toml
+    ├── images/
+    │   └── dashboard.png
     ├── sentryalert/
     │   ├── __init__.py
     │   ├── alerts.py
@@ -37,8 +46,7 @@ SentryAlert/                         # GitHub repository root
     ├── tests/
     │   └── test_scanner.py
     ├── app.py
-    ├── requirements.txt
-    └── .gitignore
+    └── requirements.txt
 ```
 
 ## Quick start
@@ -134,7 +142,11 @@ The workflow runs daily at about 09:17 UTC, subject to GitHub scheduling delays.
 
 **Scope:** these alerts cover new entries in CISA's KEV catalog. They do not cover every new CVE, and they do not detect vulnerabilities on any device.
 
-## Deploy to Streamlit Community Cloud
+## Live demo and deployment
+
+The app is deployed on Streamlit Community Cloud at **https://sentryalert.streamlit.app/**
+
+To deploy your own copy:
 
 1. Push the project to GitHub.
 2. Sign in at [Streamlit Community Cloud](https://share.streamlit.io/).
@@ -171,4 +183,4 @@ Additional ecosystems, SBOM support, better advisory prioritization, email or we
 
 ## License
 
-No license has been added yet, so all rights are reserved by default. Add a license file (MIT is a common choice for portfolio projects) if you want others to be able to reuse or contribute to the code.
+No license has been added yet, so all rights are reserved by default. Add a `LICENSE` file if you want others to be able to reuse or contribute to the code. MIT is a common choice for portfolio projects. Once you add it, replace this section with "MIT. See `LICENSE`."
