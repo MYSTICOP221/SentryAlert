@@ -183,4 +183,4 @@ Additional ecosystems, SBOM support, better advisory prioritization, email or we
 
 ## License
 
-No license has been added yet, so all rights are reserved by default. Add a `LICENSE` file if you want others to be able to reuse or contribute to the code. MIT is a common choice for portfolio projects. Once you add it, replace this section with "MIT. See `LICENSE`."
+MIT. See `LICENSE`.
